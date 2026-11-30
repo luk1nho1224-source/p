@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <h3 align="center">Pedido de pizza Más</h3>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>La pizza</legend>
+            <p>Ingredientes</p>
+            <input type="checkbox" id="queso" name="queso" value="queso" checked>
+            <label for="queso">Queso</label><br>
+            <input type="checkbox" id="pimiento" name="pimiento" value="pimiento">
+            <label for="pimiento">Pimiento</label><br>
+            <input type="checkbox" id="cebolla" name="cebolla" value="cebolla">
+            <label for="cebolla">Cebolla</label><br>
+            <input type="checkbox" id="champinones" name="champinones" value="champinones">
+            <label for="champinones">Champiñones</label>
+            <p>Tamaño</p>
+            <input type="radio" id="pequena" name="tamano" value="pequena">
+            <label for="pequena">Pequeña</label><br>
+            <input type="radio" id="mediana" name="tamano" value="mediana" checked>
+            <label for="mediana">Mediana</label><br>
+            <input type="radio" id="grande" name="tamano" value="grande">
+            <label for="grande">Grande</label>
+        </fieldset>
+        <fieldset style="border: 2px solid red;">
+            <legend>Datos de entrega</legend>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" style="border: 2px solid red;" required><br>
+            <label for="direccion">Dirección</label>
+            <input type="text" id="direccion" name="direccion" style="border: 2px solid red;" required><br>
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" style="border: 2px solid red;" placeholder="Ej. 123456789" pattern="[0-9]{9}" required><br>
+            <label for="instrucciones">Instrucciones especiales</label><br>
+            <textarea id="instrucciones" name="instrucciones" rows="12" cols="40"></textarea>
+        </fieldset>
+        <fieldset>
+            <legend>Método de pago</legend>
+            <select name="pago">
+                <option value="efectivo">Efectivo</option>
+                <option value="tarjeta">Tarjeta</option>
+            </select>
+        </fieldset>
+        <input type="submit" value="Ok" style="background-color: blue; color: white;">
+        <input type="reset" value="Limpiar" style="background-color: blue; color: white;">
+    </form>
+    <br>
+    <a href="https://www.webtenerife.com" target="_blank"><img src="img/imagen1.jpg" alt="Imagen 1" width="200" border="0"></a>
+    <a href="https://es.wikipedia.org" target="_blank"><img src="img/imagen2.jpg" alt="Imagen 2" width="200" border="0"></a>
+</html>
+
