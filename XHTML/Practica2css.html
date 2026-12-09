@@ -1,0 +1,67 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+  <title>Práctica 03 - Información sobre el producto</title>
+</head>
+<body>
+
+  <h1>Información sobre el producto</h1>
+
+  <form action="mailto:Luk1nho1224@gmail.com" method="post" enctype="text/plain">
+
+    <fieldset>
+      <legend>Datos básicos</legend>
+
+      <p style="color:#00FF00">
+        <label for="nombre">Nombre</label><br/>
+        <input type="text" id="nombre" name="nombre" size="40" style="background-color:#D3D3D3; color:blue;" />
+      </p>
+
+      <p style="color:#00FF00">
+        <label for="descripcion">Descripción</label><br/>
+        <textarea id="descripcion" name="descripcion" rows="5" cols="40" style="background-color:#D3D3D3; color:blue;"></textarea>
+      </p>
+
+      <p>
+        <label for="foto">Foto</label>
+        <input type="file" id="foto" name="foto"/>
+      </p>
+
+      <p>
+        <input type="checkbox" id="contador" name="contador"/>
+        <label for="contador">Añadir contador de visitas</label>
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Datos económicos</legend>
+
+      <p>
+        <label for="precio">Precio</label>
+        <input type="text" id="precio" name="precio" size="5" style="background-color:red; color:black; font-family:Arial; font-size:16px; font-weight:bold;"/> &euro;
+        <label for="impuestos">Impuestos</label>
+        <select id="impuestos" name="impuestos">
+          <option value="4">4%</option>
+          <option value="7">7%</option>
+          <option value="16">16%</option>
+          <option value="25">25%</option>
+        </select>
+      </p>
+
+      <p>
+        Promoción<br />
+        <input type="radio" id="ninguno" name="promocion" value="ninguno" checked="checked"/>
+        <label for="ninguno">Ninguno</label><br/>
+        <input type="radio" id="transporte" name="promocion" value="transporte"/>
+        <label for="transporte">Transporte gratuito</label><br/>
+        <input type="radio" id="descuento" name="promocion" value="descuento"/>
+        <label for="descuento" style="border:5px green;">Descuento 5%</label>
+      </p>
+    </fieldset>
+
+  </form>
+
+</body>
+</html>
